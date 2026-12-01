@@ -8,7 +8,14 @@
   const viber = "viber://chat?number=" + encodeURIComponent(intl);
 
   document.title = ME.name + " · " + ME.role;
-  $("avatar").textContent = (initials[0] || "") + (initials.length > 1 ? initials[initials.length - 1] : "");
+  const av = $("avatar");
+  av.textContent = (initials[0] || "") + (initials.length > 1 ? initials[initials.length - 1] : "");
+  if (ME.photo) {
+    const img = new Image();
+    img.alt = ME.name;
+    img.onload = () => { av.textContent = ""; av.appendChild(img); av.classList.add("has-photo"); };
+    img.src = ME.photo;   // if the photo is missing, the initials stay
+  }
   $("name").textContent = ME.name;
   $("role").textContent = ME.role;
   $("hello").textContent = ME.hello;

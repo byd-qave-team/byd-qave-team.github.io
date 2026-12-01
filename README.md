@@ -20,7 +20,11 @@ Live links look like `https://byd-qave-team.github.io/<person-folder>/`.
 
 ## What to collect from each coworker
 
-Copy and send:
+**Easiest: send them the Google Form → https://forms.gle/cvqTJuBh9eAoZdNcA**
+Answers land in the Google Sheet "NFC Tap Page Details (Responses)" in your Drive.
+(Built by `tap-page-form.gs`, saved as file TapPageForm.gs in your Apps Script "Untitled project".)
+
+Or copy and send this message instead:
 
 > Hi! Para sa NFC tap page mo, pakisend lang:
 > 1. Full name (exact spelling sa card)
@@ -31,6 +35,7 @@ Copy and send:
 > 6. TikTok link (kung meron)
 > 7. Theme: Clean o Gold? Tingnan dito: https://byd-qave-team.github.io/
 > 8. Optional: sariling greeting (kung hindi, default na lang)
+> 9. Headshot photo (malinaw, nakaharap, walang filter)
 
 Before building, check:
 - [ ] The number is active on **Viber** (the main button opens Viber)
@@ -54,10 +59,13 @@ Before building, check:
      facebook: "https://www.facebook.com/TheirPage",
      tiktok:   "https://www.tiktok.com/@theirhandle",
      instagram:"https://www.instagram.com/theirhandle/",
+     photo:    "photo.jpg",
      hello:    "Hi! 👋 Salamat sa pag-tap. ..."
    };
    ```
    For a link they don't have, use `""` and that button or icon disappears.
+   **Photo:** crop their headshot square (about 600×600, face in the upper middle), save it as
+   `photo.jpg` in their folder, and set `photo: "photo.jpg"`. With no photo, the page shows their initials.
 3. Remove the line `<meta name="robots" content="noindex">` so their page can show up in search.
 4. Upload the folder to the repo (Add file → Upload files, drag the folder in).
 5. Wait 1–2 minutes, open `https://byd-qave-team.github.io/juan-dela-cruz/` on your phone,
