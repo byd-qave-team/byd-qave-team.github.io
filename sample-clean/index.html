@@ -13,6 +13,7 @@ const ME = {
   facebook: "https://www.facebook.com/YourPageName",
   tiktok:   "https://www.tiktok.com/@yourhandle",
   instagram:"https://www.instagram.com/yourhandle/",
+  photo:    "",                                         // headshot file in this folder, e.g. "photo.jpg"
   hello:    "Hi! 👋 Salamat sa pag-tap. Message mo lang ako para sa free quotation at financing."
 };
 /* ==================================== */
@@ -24,7 +25,9 @@ html{background:var(--bg)}
 body{min-height:100vh;color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);display:flex;justify-content:center}
 main{width:100%;max-width:440px;padding:36px 16px 40px}
 .me{text-align:center}
-.avatar{width:96px;height:96px;margin:0 auto 18px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700;letter-spacing:.02em}
+.avatar{width:120px;height:120px;overflow:hidden;margin:0 auto 18px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:700;letter-spacing:.02em}
+.avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.avatar.has-photo{box-shadow:0 0 0 4px var(--panel),0 0 0 6px var(--accent)}
 h1{font-size:32px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
 .role{margin-top:6px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .hello{margin:14px auto 0;max-width:320px;font-size:16px;line-height:1.45;color:var(--soft)}
